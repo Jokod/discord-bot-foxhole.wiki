@@ -59,4 +59,38 @@ Vous aurez également la possibilité de prendre plusieurs actions à ce stade :
 
 Soon
 
-- [Lancement et Clôture d'une Opération](#lancement-et-clôture-dune-opération)
+# [Lancement et Clôture d'une Opération](#lancement-et-clôture-dune-opération)
+
+# Lancement et Clôture d'une Opération
+
+Une fois que vous avez créé une opération avec succès, vous pouvez gérer son cycle de vie en lançant et en clôturant l'opération. Le Bot Foxhole vous offre un contrôle total sur ces étapes pour coordonner efficacement vos activités de jeu. Voici comment lancer et clôturer une opération :
+
+## Lancement d'une Opération
+
+Lorsque vous êtes prêt à commencer une opération, suivez ces étapes pour la lancer :
+
+1. Allez dans le salon textuel où vous avez créé l'opération avec la commande `/create_operation`.
+
+2. Répondez aux instructions du bot en cliquant sur le bouton "Lancer"
+
+3. Le bot informera automatiquement tous les membres du serveur Discord de l'opération imminente en utilisant l'@everyone.
+
+4. Votre opération est maintenant en cours et les joueurs peuvent commencer à se préparer et à participer.
+
+## Clôture d'une Opération
+
+Une fois que l'opération est terminée, vous pouvez la clôturer en suivant ces étapes :
+
+1. Répondez aux instructions du bot en cliquant sur le bouton "Terminer"
+
+2. Tous les threads logistiques associés à l'opération seront également fermés.
+
+## Opération Annulée
+
+Si vous avez besoin d'annuler une opération avant son lancement, suivez ces étapes :
+
+1. Répondez aux instructions du bot en cliquant sur le bouton "Annuler"
+
+2. Tous les threads logistiques associés à l'opération seront également fermés.
+
+Le lancement et la clôture d'une opération vous permettent de garder le contrôle de vos activités de jeu et d'informer efficacement votre communauté. Assurez-vous de coordonner ces actions en fonction de votre stratégie de jeu et des besoins de votre serveur Discord.
