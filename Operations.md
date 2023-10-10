@@ -5,7 +5,7 @@ Cette section vous guidera à travers les différentes fonctionnalités et comma
 
 ## Table des Matières
 
-- [Création d'une Opération](#creation-dune-opération)
+- [Création d'une Opération](#create-operation)
 - [Suivi d'une Opération](#suivi-dune-opération)
 - [Lancement et Clôture d'une Opération](#lancement-et-clôture-dune-opération)
 
@@ -17,7 +17,7 @@ Prêt à commencer ? Découvrez comment créer votre première opération en sui
 
 [Création d'une Opération](#création-dune-opération)
 
-# Création d'une Opération
+[[# Création d'une Opération|create-operation]]
 
 La création d'une opération est la première étape pour organiser vos activités.
 Une opération vous permet de planifier, coordonner et informer vos joueurs des objectifs à atteindre.
