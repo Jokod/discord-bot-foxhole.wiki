@@ -35,5 +35,10 @@ Pour créer un matériel dans un groupe logistique, suivez ces étapes :
 
 2. Appuyez sur le bouton "Ajouter un matériel".
 
-3. Gérer le matériel via les différents boutons associé au matériel.
+3. Le bot vous guidera pour spécifier le type de matériel, la quantité souhaitée, et d'autres informations pertinentes.
 
+### Répondre à une Demande de Matériel
+
+Les membres du serveur Discord peuvent répondre aux demandes de matériel en utilisant les commandes appropriées dans le groupe logistique correspondant. Suivez les instructions du bot pour indiquer votre disponibilité à fournir les matériaux demandés.
+
+La gestion de la logistique avec facilite la coordination des approvisionnements et des ressources nécessaires à votre opération. Assurez-vous de créer des groupes logistiques lorsque cela est nécessaire et de répondre aux demandes de matériel pour soutenir efficacement votre équipe.
