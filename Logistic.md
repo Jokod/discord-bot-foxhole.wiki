@@ -21,6 +21,12 @@ Voici comment créer un groupe logistique :
 
 5. Une fois que le thread logistique est créé, les membres du serveur Discord peuvent consulter les demandes de matériel et y répondre.
 
+## Suppression d'un Groupe Logistique
+
+1. Accédez au salon textuel de du groupe logistique.
+
+2. Cliquez sur le bouton appropriée pour fermer le groupe en question.
+
 ## Gestion des Matériaux
 
 Une fois qu'un groupe logistique est créé, vous pouvez commencer à gérer les matériaux et les demandes.
