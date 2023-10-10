@@ -59,9 +59,7 @@ Vous aurez également la possibilité de prendre plusieurs actions à ce stade :
 
 Soon
 
-# [Lancement et Clôture d'une Opération](#lancement-et-clôture-dune-opération)
-
-# Lancement et Clôture d'une Opération
+# [Lancement et Clôture d'une Opération](launch-and-close)
 
 Une fois que vous avez créé une opération avec succès, vous pouvez gérer son cycle de vie en lançant et en clôturant l'opération. Le Bot Foxhole vous offre un contrôle total sur ces étapes pour coordonner efficacement vos activités de jeu. Voici comment lancer et clôturer une opération :
 
