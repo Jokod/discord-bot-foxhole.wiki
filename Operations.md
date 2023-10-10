@@ -5,7 +5,7 @@ Cette section vous guidera à travers les différentes fonctionnalités et comma
 
 ## Table des Matières
 
-- [Création d'une Opération](create-operation)
+- [Création d'une Opération](#création-dune-opération)
 - [Suivi d'une Opération](#suivi-dune-opération)
 - [Lancement et Clôture d'une Opération](#lancement-et-clôture-dune-opération)
 
@@ -55,3 +55,8 @@ Vous aurez également la possibilité de prendre plusieurs actions à ce stade :
 
 - **Logistique :** Si votre opération nécessite une gestion logistique spécifique, vous pouvez créer un thread logistique en cliquant sur ce bouton.
 
+# [[Suivi d'une Opération|follow-operation]]
+
+Soon
+
+- [Lancement et Clôture d'une Opération](#lancement-et-clôture-dune-opération)
