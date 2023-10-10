@@ -5,7 +5,7 @@ Cette section vous guidera à travers les différentes fonctionnalités et comma
 
 ## Table des Matières
 
-- [Création d'une Opération](#create-operation)
+- [Création d'une Opération](#création-dune-opération)
 - [Suivi d'une Opération](#suivi-dune-opération)
 - [Lancement et Clôture d'une Opération](#lancement-et-clôture-dune-opération)
 
@@ -13,9 +13,7 @@ Vous découvrirez ici comment tirer le meilleur parti du bot pour coordonner vos
 
 _Note : Avant de plonger dans les détails, assurez-vous que le Bot Foxhole est correctement configuré sur votre serveur Discord. Consultez la [page de configuration](https://github.com/Jokod/discord-bot-foxhole/wiki/Setup) pour plus d'informations.
 
-Prêt à commencer ? Découvrez comment créer votre première opération en suivant le lien ci-dessous :
-
-[Création d'une Opération](#création-dune-opération)
+Prêt à commencer ? Découvrez comment créer votre première opération en suivant :
 
 # [[Création d'une Opération|create-operation]]
 
