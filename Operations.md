@@ -17,7 +17,7 @@ Prêt à commencer ? Découvrez comment créer votre première opération en sui
 
 [Création d'une Opération](#création-dune-opération)
 
-[[# Création d'une Opération|create-operation]]
+# [[Création d'une Opération|create-operation]]
 
 La création d'une opération est la première étape pour organiser vos activités.
 Une opération vous permet de planifier, coordonner et informer vos joueurs des objectifs à atteindre.
