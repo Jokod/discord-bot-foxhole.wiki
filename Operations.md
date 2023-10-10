@@ -13,6 +13,8 @@ Vous découvrirez ici comment tirer le meilleur parti du bot pour coordonner vos
 
 _Note : Avant de plonger dans les détails, assurez-vous que le Bot Foxhole est correctement configuré sur votre serveur Discord. Consultez la [page de configuration](https://github.com/Jokod/discord-bot-foxhole/wiki/Setup) pour plus d'informations.
 
+Cette fonctionnalité doit être réservé au responsable des opérations et/ou au responsable logistique.
+
 Prêt à commencer ? Découvrez comment créer votre première opération en suivant :
 
 # [[Création d'une Opération|create-operation]]
