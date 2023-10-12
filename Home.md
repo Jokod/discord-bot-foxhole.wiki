@@ -10,8 +10,6 @@ Our Foxhole bot is a powerful tool that offers many features to help players org
 
 - **Simplified Logistics:** It automates many logistical tasks, such as resource distribution, route planning, and inventory management.
 
-- **Enhanced Communication:** The bot integrates in-game communication tools, such as voice channels and operation-specific text channels.
-
 - **Customization:** It's fully configurable to fit the specific needs of your team or Discord server.
 
 ## How to Use this Wiki
@@ -40,8 +38,6 @@ Notre bot Foxhole est un outil puissant qui offre de nombreuses fonctionnalités
 - **Gestion des Opérations :** Le bot peut créer, suivre et mettre à jour des opérations en temps réel, permettant aux joueurs de travailler ensemble vers un objectif commun.
 
 - **Logistique Simplifiée :** Il automatise de nombreuses tâches logistiques, telles que la distribution de ressources, la planification des itinéraires et la gestion des stocks.
-
-- **Communication Facilitée :** Le bot intègre des outils de communication en jeu, tels que des canaux vocaux et des salons textuels spécifiques aux opérations.
 
 - **Personnalisation :** Il est entièrement configurable pour s'adapter aux besoins spécifiques de votre équipe ou de votre serveur Discord.
 
