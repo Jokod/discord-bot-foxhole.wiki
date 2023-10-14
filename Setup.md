@@ -8,7 +8,7 @@ Avant de commencer la configuration, assurez-vous que le bot est invité sur vot
 
 Ouvrez ce lien dans votre navigateur et suivez les instructions pour inviter le bot sur votre serveur Discord : 
 
-[Ajouter le bot à mon serveur](https://discord.com/api/oauth2/authorize?client_id=1149421904428544081&permissions=17929341111360&scope=applications.commands%20bot)
+[Ajouter le bot à mon serveur](https://discord.com/api/oauth2/authorize?client_id=1149421904428544081&permissions=17998060588096&scope=applications.commands%20bot)
 
 ## Étape 2 : Paramétrer les Autorisations
 
