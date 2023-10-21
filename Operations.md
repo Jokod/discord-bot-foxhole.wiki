@@ -53,7 +53,7 @@ Vous aurez également la possibilité de prendre plusieurs actions à ce stade :
 
 - **Lancer l'Opération :** Si tout est prêt et que vous souhaitez lancer immédiatement l'opération, cliquez sur le bouton "Lancer" Cela informera tous les membres du serveur de l'opération imminente.
 
-- **Annuler l'Opération :** Si vous avez besoin de d'annuler l'opération, cliquez sur le bouton "Annuler"
+- **Annuler l'Opération :** Si vous avez besoin d'annuler l'opération, cliquez sur le bouton "Annuler"
 
 - **Logistique :** Si votre opération nécessite une gestion logistique spécifique, vous pouvez créer un thread logistique en cliquant sur ce bouton.
 
@@ -63,7 +63,7 @@ Soon
 
 # [Lancement et Clôture d'une Opération](launch-and-close)
 
-Une fois que vous avez créé une opération avec succès, vous pouvez gérer son cycle de vie en lançant et en clôturant l'opération. Le Bot Foxhole vous offre un contrôle total sur ces étapes pour coordonner efficacement vos activités de jeu. Voici comment lancer et clôturer une opération :
+Une fois que vous avez créé une opération avec succès, vous pouvez gérer son cycle de vie en lançant ou en clôturant l'opération. Le Bot Foxhole vous offre un contrôle total sur ces étapes pour coordonner efficacement vos activités de jeu. Voici comment lancer ou clôturer une opération :
 
 ## Lancement d'une Opération
 
@@ -71,26 +71,26 @@ Lorsque vous êtes prêt à commencer une opération, suivez ces étapes pour la
 
 1. Allez dans le salon textuel où vous avez créé l'opération avec la commande `/create_operation`.
 
-2. Répondez aux instructions du bot en cliquant sur le bouton "Lancer"
+2. Répondez aux instructions du bot, et quand l'opération est créée, vous pouvez cliquez sur le bouton "Lancer"
 
 3. Le bot informera automatiquement tous les membres du serveur Discord de l'opération imminente en utilisant l'@everyone.
 
-4. Votre opération est maintenant en cours et les joueurs peuvent commencer à se préparer et à participer.
+4. Votre opération est maintenant changera de statut à "en cours".
 
 ## Clôture d'une Opération
 
 Une fois que l'opération est terminée, vous pouvez la clôturer en suivant ces étapes :
 
-1. Répondez aux instructions du bot en cliquant sur le bouton "Terminer"
+1. Cliquez simplement sur le bouton "Terminer"
 
-2. Tous les threads logistiques associés à l'opération seront également fermés.
+2. Tous les threads logistiques et les demandes de matériaux associés à l'opération seront retirés.
 
 ## Opération Annulée
 
 Si vous avez besoin d'annuler une opération avant son lancement, suivez ces étapes :
 
-1. Répondez aux instructions du bot en cliquant sur le bouton "Annuler"
+1. Cliquez simplement sur le bouton "Annuler"
 
-2. Tous les threads logistiques associés à l'opération seront également fermés.
+2. Tous les threads logistiques et les demandes de matériaux associés à l'opération seront retirés.
 
 Le lancement et la clôture d'une opération vous permettent de garder le contrôle de vos activités de jeu et d'informer efficacement votre communauté. Assurez-vous de coordonner ces actions en fonction de votre stratégie de jeu et des besoins de votre serveur Discord.
